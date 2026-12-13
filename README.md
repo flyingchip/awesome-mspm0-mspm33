@@ -1,6 +1,6 @@
 # Awesome MSPM0 + MSPM33
 
-A list of projects built with **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cortex-M33) microcontrollers, made by students, hobbyists and engineers. Every entry links to the author's own repository.
+A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cortex-M33) microcontrollers, made by students, hobbyists and engineers. Entries link to the author's own repository or website.
 
 > **Unofficial.** This is a community list. It is not run, sponsored or endorsed by Texas Instruments. For official support use the [TI E2E forums](https://e2e.ti.com/).
 
@@ -40,6 +40,7 @@ A list of projects built with **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cor
 
 - [mspm0c1104sdsgr_ti](https://github.com/UNIT-Electronics-MX/mspm0c1104sdsgr_ti) - Project template with CMake, the GNU Arm toolchain and pyOCD. MSPM0C1104.
 - [platform-ti-mspm0](https://github.com/Berkays/platform-ti-mspm0) - MSPM0 support for PlatformIO.
+- [TI Chip Finder](https://chipfinder.insightme.org) - Connects AI assistants such as Claude or ChatGPT to TI part data and datasheets, to help pick a chip. MSPM0 and other TI chips.
 
 ## Talk to others
 
@@ -54,6 +55,6 @@ A list of projects built with **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cor
 
 ## About this list
 
-The first entries were picked from public repositories on GitHub without asking their authors first. If your project is listed and you want the text changed or the entry removed, open a pull request or post in [Ideas](../../discussions/categories/ideas).
+Most of the first entries were picked from public repositories on GitHub without asking their authors first. If your project is listed and you want the text changed or the entry removed, open a pull request or post in [Ideas](../../discussions/categories/ideas).
 
 Each linked project has its own license. The text of this list is under the [MIT License](LICENSE). MSPM0 and MSPM33 are names used by Texas Instruments for its products; they are used here only to say which chips the projects run on.

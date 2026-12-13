@@ -4,9 +4,9 @@ Your code stays in your own repository, so visitors and stars go to you.
 
 ## Before you start
 
-- Your project is in a public repository of your own. You have none yet? [Create one](https://github.com/new) and upload your files there.
-- It uses an MSPM0 or MSPM33 chip.
-- Its README says what the project does and which chip or board it uses. A photo helps a lot.
+- Your project is in a public repository of your own. You have none yet? [Create one](https://github.com/new) and upload your files there. A tool that runs as a website can link to the website instead.
+- It uses an MSPM0 or MSPM33 chip, or helps people work with them.
+- Its README or website says what the project does and which chip or board it uses. A photo helps a lot.
 - A license is recommended. Without one, others may look at your code but not reuse it.
 
 ## Add one line
