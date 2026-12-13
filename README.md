@@ -1,4 +1,4 @@
-# MSPM Community
+# Awesome MSPM0 + MSPM33
 
 A list of projects built with **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cortex-M33) microcontrollers, made by students, hobbyists and engineers. Every entry links to the author's own repository.
 
@@ -54,6 +54,6 @@ A list of projects built with **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm Cor
 
 ## About this list
 
-The first entries were picked from public repositories on GitHub. If your project is listed and you want the text changed or the entry removed, open a pull request or post in [Ideas](../../discussions/categories/ideas).
+The first entries were picked from public repositories on GitHub without asking their authors first. If your project is listed and you want the text changed or the entry removed, open a pull request or post in [Ideas](../../discussions/categories/ideas).
 
 Each linked project has its own license. The text of this list is under the [MIT License](LICENSE). MSPM0 and MSPM33 are names used by Texas Instruments for its products; they are used here only to say which chips the projects run on.
