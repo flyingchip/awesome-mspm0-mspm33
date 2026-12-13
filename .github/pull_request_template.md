@@ -1,0 +1,4 @@
+- [ ] I added one line in the right section, in alphabetical order
+- [ ] The link works, and the project's README names the chip or board
+- [ ] I made this work or may share it
+- [ ] No passwords, keys or confidential material
