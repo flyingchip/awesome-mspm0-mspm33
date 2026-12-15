@@ -15,7 +15,7 @@ Your code stays in your own repository, so visitors and stars go to you.
 2. Add your line to the section that fits, in alphabetical order:
 
    ```markdown
-   - [Project name](https://github.com/you/your-project) - What it does, in one sentence. Chip.
+   - [Project name](https://github.com/you/your-project) - What it does, in one sentence. Which part used.
    ```
 
 3. Click **Commit changes**, then **Propose changes**, then **Create pull request**.
