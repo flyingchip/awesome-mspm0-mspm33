@@ -18,7 +18,7 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [Talk to others](#talk-to-others)
 - [Get started](#get-started)
 
-## Robots and cars
+## Robotics
 
 - [2024-NUEDC-H-TI_CAR](https://github.com/abcuer/2024-NUEDC-H-TI_CAR) - Car that drives a course by gyroscope, wheel encoders and line sensors, built for a 2024 student contest task. MSPM0G3507. (Chinese)
 - [2025-Electronic-Design-Competition-E](https://github.com/MadGodBob/2025-Electronic-Design-Competition-E) - Car that follows a line and keeps aiming at a target, with an OpenMV camera. MSPM0G3507. (Chinese)
