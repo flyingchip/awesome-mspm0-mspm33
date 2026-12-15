@@ -8,7 +8,8 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 
 ## Contents
 
-- [Robots and cars](#robots-and-cars)
+- [Get started](#get-started)
+- [Robotics](#robotics)
 - [Displays and instruments](#displays-and-instruments)
 - [Games, music and experiments](#games-music-and-experiments)
 - [Drivers and libraries](#drivers-and-libraries)
@@ -16,7 +17,11 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [Templates and tools](#templates-and-tools)
 - [Courses](#courses)
 - [Talk to others](#talk-to-others)
-- [Get started](#get-started)
+
+## Get started
+
+- [mspm0-sdk](https://github.com/TexasInstruments/mspm0-sdk) - TI's software kit for MSPM0.
+- [mspm33-sdk](https://github.com/TexasInstruments/mspm33-sdk) - TI's software kit for MSPM33.
 
 ## Robotics
 
@@ -86,10 +91,6 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [Q&A](../../discussions/categories/q-a) - Ask for help.
 - [Ideas](../../discussions/categories/ideas) - Suggest something for this list.
 
-## Get started
-
-- [mspm0-sdk](https://github.com/TexasInstruments/mspm0-sdk) - TI's software kit for MSPM0.
-- [mspm33-sdk](https://github.com/TexasInstruments/mspm33-sdk) - TI's software kit for MSPM33.
 
 ## About this list
 
