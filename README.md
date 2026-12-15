@@ -9,9 +9,11 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 ## Contents
 
 - [Get started](#get-started)
-- [Robotics](#robotics)
-- [Displays and instruments](#displays-and-instruments)
-- [Games, music and experiments](#games-music-and-experiments)
+- Applications
+  - [Robotics](#robotics)
+  - [Displays and instruments](#displays-and-instruments)
+  - [Games, music and experiments](#games-music-and-experiments)
+- [CodeShift](#codeshift)
 - [Drivers and libraries](#drivers-and-libraries)
 - [Boards and hardware](#boards-and-hardware)
 - [Templates and tools](#templates-and-tools)
@@ -49,6 +51,8 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [LED Watch](https://github.com/roccovp3/LED_Watch) - Wristwatch that shows the time with 72 LEDs and fits in a standard watch case. MSPM0G3507.
 - [MinQ-II](https://github.com/SanathM12/MinQ-II) - Desktop demonstrator that shows the idea of a quantum algorithm with lasers, polarizers, waveplates and servos. MSPM0G3507.
 
+## CodeShift
+  
 ## Drivers and libraries
 
 - [ElegantDebug](https://github.com/WilliTourt/ElegantDebug) - Small C/C++ library for debug logs over UART or USB. MSPM0 and other chips.
