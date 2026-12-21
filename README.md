@@ -62,7 +62,8 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [mspm0_a4988_lib](https://github.com/jancumps/mspm0_a4988_lib) - C++ driver for the A4988 stepper motor chip, with a linked example project. MSPM0.
 - [MSPM0_Seesaw](https://github.com/mkadie/MSPM0_Seesaw) - Makes the chip act as an Adafruit Seesaw-compatible I2C button and pin expander, for CircuitPython and Arduino. MSPM0G3507.
 - [ZLC_MSPM0_Peripheral_Library](https://github.com/ZhijianLi2003/ZLC_MSPM0_Peripheral_Library) - Peripheral library written for the 2024 Chinese student electronics contest. MSPM0G3507.
-
+- [MSPM0 WS2811 timer driver w DMA](https://github.com/muxedup/mspm0-ws2811-timer-dma) - Driver for MSPM0L2228 using timer events and DMA to generate bit patterns for WS2811 LED controllers.
+  
 ## Boards and hardware
 
 - [easyL1105](https://github.com/shabaz123/easyL1105) - Simple development board and a smaller version, with circuit board files and a starter project for Keil or GCC. MSPM0L1105.
