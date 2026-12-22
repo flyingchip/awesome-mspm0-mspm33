@@ -51,7 +51,6 @@ A list of projects and tools for **MSPM0** (Arm Cortex-M0+) and **MSPM33** (Arm 
 - [LED Watch](https://github.com/roccovp3/LED_Watch) - Wristwatch that shows the time with 72 LEDs and fits in a standard watch case. MSPM0G3507.
 - [MinQ-II](https://github.com/SanathM12/MinQ-II) - Desktop demonstrator that shows the idea of a quantum algorithm with lasers, polarizers, waveplates and servos. MSPM0G3507.
 
-## CodeShift
   
 ## Drivers and libraries
 
